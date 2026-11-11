@@ -1,4 +1,4 @@
-## Hi there 👋
+## Lihatlah Dunia 👋
 
 <!--
 **zafrulizham/zafrulizham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
